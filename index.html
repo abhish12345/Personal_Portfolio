@@ -69,8 +69,8 @@
         ]
       }
     </script>
-    <link rel="stylesheet" href="portfolio.css">
-    <script src="portfolio.js" defer></script>
+    <link rel="stylesheet" href="portfolio.css?v=2">
+    <script src="portfolio.js?v=2" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -518,14 +518,16 @@
           <div class="row">
             <div class="contact-left" data-aos="fade-right">
               <div class="contact-info">
-                <a class="contact-item" href="mailto:abhishekkumarnwd71@gmail.com">
+                <div class="contact-item email-card">
                   <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
-                  <div>
-                    <h3>Email</h3>
-                    <p>abhishekkumarnwd71@gmail.com</p>
+                  <div class="email-body">
+                    <div class="email-heading">
+                      <h3>Email</h3>
+                      <button class="copy-address" type="button" aria-live="polite" hidden>Copy email</button>
+                    </div>
+                    <p><a href="mailto:abhishekkumarnwd71@gmail.com">abhishekkumarnwd71@gmail.com</a></p>
                   </div>
-                </a>
-                <button class="copy-address" type="button" aria-live="polite" hidden>Copy email</button>
+                </div>
                 <a class="contact-item" href="tel:+919431853882">
                   <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
                   <div>

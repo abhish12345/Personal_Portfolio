@@ -9,12 +9,12 @@
   if (copy && navigator.clipboard) {
     copy.hidden = false;
     copy.addEventListener('click', async () => {
-      const email = document.querySelector('.contact-item[href^="mailto:"]').href.slice(7);
+      const email = document.querySelector('.email-body a[href^="mailto:"]').href.slice(7);
       try {
         await navigator.clipboard.writeText(email);
         copy.textContent = 'Email copied';
       } catch {
-        copy.textContent = 'Select the address above to copy';
+        copy.textContent = 'Copy manually';
       }
       setTimeout(() => { copy.textContent = 'Copy email'; }, 2500);
     });
