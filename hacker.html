@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abhishek Kumar // AI/ML Engineer &mdash; Hacker Mode</title>
+    <title>Abhishek Kumar // AI &amp; Machine Learning Engineer &mdash; Hacker Mode</title>
     <meta name="description" content="Hacker Mode portfolio of Abhishek Kumar, an AI/ML engineer building production speech, vision, and generative AI systems. Explore the 3D terminal, case files, and interactive command palette.">
     <meta name="author" content="Abhishek Kumar">
     <meta name="theme-color" content="#030806">
@@ -12,13 +12,13 @@
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Abhishek Kumar &mdash; Hacker Mode">
-    <meta property="og:title" content="Abhishek Kumar // AI/ML Engineer &mdash; Hacker Mode">
-    <meta property="og:description" content="A fully interactive, terminal-inspired portfolio: 3D neural hero, case files, and production AI systems.">
+    <meta property="og:title" content="Abhishek Kumar // AI &amp; Machine Learning Engineer &mdash; Hacker Mode">
+    <meta property="og:description" content="Explore Abhishek Kumar’s Python and AI projects, tenant isolation tests, speech tools and GraphRAG evaluation in a browser terminal.">
     <meta property="og:url" content="https://abhi-portfolio-green.vercel.app/hacker">
     <meta property="og:image" content="https://abhi-portfolio-green.vercel.app/images/og-cover.jpg?v=6">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Abhishek Kumar // AI/ML Engineer &mdash; Hacker Mode">
-    <meta name="twitter:description" content="A fully interactive, terminal-inspired portfolio: 3D neural hero, case files, and production AI systems.">
+    <meta name="twitter:title" content="Abhishek Kumar // AI &amp; Machine Learning Engineer &mdash; Hacker Mode">
+    <meta name="twitter:description" content="Explore Abhishek Kumar’s Python and AI projects, tenant isolation tests, speech tools and GraphRAG evaluation in a browser terminal.">
     <meta name="twitter:image" content="https://abhi-portfolio-green.vercel.app/images/og-cover.jpg?v=6">
 
     <link rel="icon" type="image/x-icon" href="images/favicon.ico?v=6">
@@ -67,6 +67,8 @@
         ]
       }
     </script>
+    <link rel="stylesheet" href="portfolio.css">
+    <script src="portfolio.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -195,17 +197,17 @@
               <span class="sr-only">AI/ML Engineer specializing in speech, vision, and generative AI.</span>
               <span class="typed-role" aria-hidden="true">AI/ML Engineer</span><span class="typed-cursor" aria-hidden="true"></span>
             </p>
-            <p class="hero-lede" data-reveal>I build production AI systems that <strong>see</strong>, <strong>hear</strong>, and <strong>reason</strong> &mdash; from real-time voice biometrics to multi-model computer vision and GraphRAG platforms. 2.5+ years turning research into systems people can actually use.</p>
+            <p class="hero-lede" data-reveal>I build production AI systems that <strong>see</strong>, <strong>hear</strong>, and <strong>reason</strong> &mdash; from real-time voice biometrics to multi-model computer vision and GraphRAG platforms. I have worked in AI since January 2024, including two internships.</p>
             <div class="hero-actions" data-reveal>
               <a class="btn btn--primary" href="#projects"><span aria-hidden="true">$</span> ls ./projects <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
               <a class="btn btn--ghost" href="images/Abhishek_Kumar_CV.pdf" download="Abhishek_Kumar_CV.pdf"><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg> download cv</a>
               <a class="btn btn--text" href="index.html">Recruiter Mode <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
             </div>
             <dl class="hero-stats" data-reveal>
-              <div><dt>Experience</dt><dd>2.5<span>+</span></dd></div>
+              <div><dt>Years total</dt><dd data-tenure>2.5+</dd></div>
               <div><dt>Voice accuracy</dt><dd>94<span>%</span></dd></div>
               <div><dt>Entities screened</dt><dd>30K<span>+</span></dd></div>
-              <div><dt>Cameras</dt><dd>50<span>+</span></dd></div>
+              <div><dt>Queries / day</dt><dd>15K<span>+</span></dd></div>
             </dl>
             <div class="hero-terminal" data-reveal>
               <div class="terminal-bar" aria-hidden="true"><span class="terminal-dots"><i></i><i></i><i></i></span><span>abhishek@portfolio: ~</span><span class="terminal-bar__tag">zsh</span></div>
@@ -287,7 +289,7 @@
                 <div><dt>Focus</dt><dd>Speech &middot; Vision &middot; GenAI</dd></div>
                 <div><dt>Base</dt><dd>Noida, India</dd></div>
                 <div><dt>Remote</dt><dd>Yes / hybrid</dd></div>
-                <div><dt>Experience</dt><dd>2.5+ years</dd></div>
+                <div><dt>Experience</dt><dd><span data-tenure>2.5+</span> years including internships</dd></div>
                 <div><dt>Education</dt><dd>B.Tech, ECE</dd></div>
               </dl>
               <div class="dossier__stack">
@@ -305,51 +307,58 @@
                 <h3>tech.arsenal</h3>
               </div>
               <div class="filter-group" role="group" aria-label="Filter skills by category">
-                <button class="filter is-active" type="button" data-skill-filter="all" aria-pressed="true">all <span>34</span></button>
-                <button class="filter" type="button" data-skill-filter="genai" aria-pressed="false">genai <span>8</span></button>
+                <button class="filter is-active" type="button" data-skill-filter="all" aria-pressed="true">all <span>41</span></button>
+                <button class="filter" type="button" data-skill-filter="genai" aria-pressed="false">genai <span>11</span></button>
                 <button class="filter" type="button" data-skill-filter="speech" aria-pressed="false">speech <span>6</span></button>
                 <button class="filter" type="button" data-skill-filter="vision" aria-pressed="false">vision <span>6</span></button>
                 <button class="filter" type="button" data-skill-filter="ml" aria-pressed="false">ml <span>6</span></button>
-                <button class="filter" type="button" data-skill-filter="backend" aria-pressed="false">backend <span>8</span></button>
+                <button class="filter" type="button" data-skill-filter="backend" aria-pressed="false">backend <span>12</span></button>
               </div>
             </div>
             <ul class="skill-grid" id="skill-grid">
-              <li class="skill" data-cat="genai"><span aria-hidden="true">+</span>LangChain</li>
-              <li class="skill" data-cat="genai"><span aria-hidden="true">+</span>LangGraph</li>
-              <li class="skill" data-cat="genai"><span aria-hidden="true">+</span>LlamaIndex</li>
-              <li class="skill" data-cat="genai"><span aria-hidden="true">+</span>RAG</li>
-              <li class="skill" data-cat="genai"><span aria-hidden="true">+</span>GraphRAG</li>
-              <li class="skill" data-cat="genai"><span aria-hidden="true">+</span>Neo4j</li>
-              <li class="skill" data-cat="genai"><span aria-hidden="true">+</span>ChromaDB</li>
-              <li class="skill" data-cat="genai"><span aria-hidden="true">+</span>Qdrant</li>
-              <li class="skill" data-cat="speech"><span aria-hidden="true">+</span>ECAPA-TDNN</li>
-              <li class="skill" data-cat="speech"><span aria-hidden="true">+</span>Wav2Vec2</li>
-              <li class="skill" data-cat="speech"><span aria-hidden="true">+</span>Whisper</li>
-              <li class="skill" data-cat="speech"><span aria-hidden="true">+</span>Bark / Coqui TTS</li>
-              <li class="skill" data-cat="speech"><span aria-hidden="true">+</span>Speaker ID</li>
-              <li class="skill" data-cat="speech"><span aria-hidden="true">+</span>Audio Diarization</li>
-              <li class="skill" data-cat="vision"><span aria-hidden="true">+</span>YOLOv8 / v11</li>
-              <li class="skill" data-cat="vision"><span aria-hidden="true">+</span>OpenCV</li>
-              <li class="skill" data-cat="vision"><span aria-hidden="true">+</span>RetinaFace</li>
-              <li class="skill" data-cat="vision"><span aria-hidden="true">+</span>ArcFace</li>
-              <li class="skill" data-cat="vision"><span aria-hidden="true">+</span>PaddleOCR</li>
-              <li class="skill" data-cat="vision"><span aria-hidden="true">+</span>Tesseract</li>
-              <li class="skill" data-cat="ml"><span aria-hidden="true">+</span>PyTorch</li>
-              <li class="skill" data-cat="ml"><span aria-hidden="true">+</span>TensorFlow</li>
-              <li class="skill" data-cat="ml"><span aria-hidden="true">+</span>Scikit-learn</li>
-              <li class="skill" data-cat="ml"><span aria-hidden="true">+</span>DistilBERT</li>
-              <li class="skill" data-cat="ml"><span aria-hidden="true">+</span>SVM</li>
-              <li class="skill" data-cat="ml"><span aria-hidden="true">+</span>XGBoost</li>
-              <li class="skill" data-cat="backend"><span aria-hidden="true">+</span>Python</li>
-              <li class="skill" data-cat="backend"><span aria-hidden="true">+</span>FastAPI</li>
-              <li class="skill" data-cat="backend"><span aria-hidden="true">+</span>Django</li>
-              <li class="skill" data-cat="backend"><span aria-hidden="true">+</span>Docker</li>
-              <li class="skill" data-cat="backend"><span aria-hidden="true">+</span>AWS</li>
-              <li class="skill" data-cat="backend"><span aria-hidden="true">+</span>MongoDB</li>
-              <li class="skill" data-cat="backend"><span aria-hidden="true">+</span>PostgreSQL</li>
-              <li class="skill" data-cat="backend"><span aria-hidden="true">+</span>Redis</li>
-            </ul>
-            <p class="filter-status" id="skill-status" role="status" aria-live="polite">Showing all 34 capabilities</p>
+<li class="skill" data-cat="genai"><span aria-hidden="true">+</span>LangChain</li>
+<li class="skill" data-cat="genai"><span aria-hidden="true">+</span>LangGraph</li>
+<li class="skill" data-cat="genai"><span aria-hidden="true">+</span>LlamaIndex</li>
+<li class="skill" data-cat="genai"><span aria-hidden="true">+</span>RAG</li>
+<li class="skill" data-cat="genai"><span aria-hidden="true">+</span>GraphRAG</li>
+<li class="skill" data-cat="genai"><span aria-hidden="true">+</span>Neo4j</li>
+<li class="skill" data-cat="genai"><span aria-hidden="true">+</span>ChromaDB</li>
+<li class="skill" data-cat="genai"><span aria-hidden="true">+</span>Qdrant</li>
+<li class="skill" data-cat="genai"><span aria-hidden="true">+</span>Ragas</li>
+<li class="skill" data-cat="genai"><span aria-hidden="true">+</span>Ollama</li>
+<li class="skill" data-cat="genai"><span aria-hidden="true">+</span>QLoRA</li>
+<li class="skill" data-cat="speech"><span aria-hidden="true">+</span>ECAPA-TDNN</li>
+<li class="skill" data-cat="speech"><span aria-hidden="true">+</span>Wav2Vec2</li>
+<li class="skill" data-cat="speech"><span aria-hidden="true">+</span>Whisper</li>
+<li class="skill" data-cat="speech"><span aria-hidden="true">+</span>Bark / Coqui TTS</li>
+<li class="skill" data-cat="speech"><span aria-hidden="true">+</span>Speaker identification</li>
+<li class="skill" data-cat="speech"><span aria-hidden="true">+</span>Speaker diarization</li>
+<li class="skill" data-cat="vision"><span aria-hidden="true">+</span>YOLOv8 / YOLO11</li>
+<li class="skill" data-cat="vision"><span aria-hidden="true">+</span>OpenCV</li>
+<li class="skill" data-cat="vision"><span aria-hidden="true">+</span>RetinaFace</li>
+<li class="skill" data-cat="vision"><span aria-hidden="true">+</span>ArcFace</li>
+<li class="skill" data-cat="vision"><span aria-hidden="true">+</span>PaddleOCR</li>
+<li class="skill" data-cat="vision"><span aria-hidden="true">+</span>Tesseract</li>
+<li class="skill" data-cat="ml"><span aria-hidden="true">+</span>PyTorch</li>
+<li class="skill" data-cat="ml"><span aria-hidden="true">+</span>TensorFlow</li>
+<li class="skill" data-cat="ml"><span aria-hidden="true">+</span>scikit-learn</li>
+<li class="skill" data-cat="ml"><span aria-hidden="true">+</span>DistilBERT</li>
+<li class="skill" data-cat="ml"><span aria-hidden="true">+</span>SVM</li>
+<li class="skill" data-cat="ml"><span aria-hidden="true">+</span>XGBoost</li>
+<li class="skill" data-cat="backend"><span aria-hidden="true">+</span>Python</li>
+<li class="skill" data-cat="backend"><span aria-hidden="true">+</span>FastAPI</li>
+<li class="skill" data-cat="backend"><span aria-hidden="true">+</span>Django</li>
+<li class="skill" data-cat="backend"><span aria-hidden="true">+</span>Docker</li>
+<li class="skill" data-cat="backend"><span aria-hidden="true">+</span>AWS</li>
+<li class="skill" data-cat="backend"><span aria-hidden="true">+</span>MongoDB</li>
+<li class="skill" data-cat="backend"><span aria-hidden="true">+</span>PostgreSQL</li>
+<li class="skill" data-cat="backend"><span aria-hidden="true">+</span>Redis</li>
+<li class="skill" data-cat="backend"><span aria-hidden="true">+</span>WebSockets</li>
+<li class="skill" data-cat="backend"><span aria-hidden="true">+</span>pytest</li>
+<li class="skill" data-cat="backend"><span aria-hidden="true">+</span>GitHub Actions</li>
+<li class="skill" data-cat="backend"><span aria-hidden="true">+</span>SQL</li>
+</ul>
+            <p class="filter-status" id="skill-status" role="status" aria-live="polite">Showing all 41 capabilities</p>
           </div>
 
           <div class="edu-grid">
@@ -369,10 +378,10 @@
                   </div>
                 </li>
                 <li>
-                  <span class="edu-date">2024 &mdash; 2025</span>
+                  <span class="edu-date">2024</span>
                   <div>
                     <h3>Java &amp; Python Full Stack Training</h3>
-                    <p>Kodnest &mdash; Aug 2024 to Jan 2025</p>
+                    <p>Kodnest &mdash; Dec 2024</p>
                     <span class="edu-note">Practical application development across the stack</span>
                   </div>
                 </li>
@@ -402,8 +411,8 @@
         <div class="container">
           <header class="section-head" data-reveal>
             <p class="section-kicker">02 // INTERACTIVE REPL</p>
-            <h2 id="terminal-title"><span class="prompt" aria-hidden="true">&gt;</span> ./terminal --live</h2>
-            <p class="section-lede">Direct interface to the engineering workstation. Run commands, test the Ragas benchmark, or inspect production telemetry.</p>
+            <h2 id="terminal-title"><span class="prompt" aria-hidden="true">&gt;</span> ./terminal --portfolio</h2>
+            <p class="section-lede">Explore my projects, read the GraphRAG evaluation summary or download my résumé. Commands run locally in this page.</p>
           </header>
 
           <div class="interactive-terminal" data-reveal>
@@ -468,12 +477,7 @@
                   <h3>Python Developer (AI/ML)</h3>
                   <span class="exp__company">@ Softel Solutions</span>
                 </div>
-                <ul class="exp__bullets">
-                  <li><strong>Real-time speaker ID</strong> &mdash; deployed a voice biometric system using PyTorch, ECAPA-TDNN (Wav2Vec2), and ChromaDB, reaching 94% accuracy across 250+ users.</li>
-                  <li><strong>Enterprise hybrid RAG / GraphRAG</strong> &mdash; scaled a retrieval platform to 15K+ daily queries for 1,200+ users with FastAPI, Neo4j, ChromaDB, and Redis RQ; a 400-query Ragas evaluation cut hallucinations by 22% and latency by 35%.</li>
-                  <li><strong>Geospatial data pipeline</strong> &mdash; built an asyncio / multi-threaded ingestion engine for 100+ atmospheric parameters and satellite tiles, with 10K-document MongoDB bulk writes and 40% higher throughput.</li>
-                  <li><strong>STT / TTS microservices</strong> &mdash; shipped Whisper and Bark / Coqui speech services with FastAPI and Docker.</li>
-                </ul>
+                <ul class="exp__bullets" data-job="0"><!-- shared:job0 --><li>Scaled hybrid RAG and GraphRAG search to 15,000+ queries a day for 1,200+ users with FastAPI, Neo4j, ChromaDB and Redis RQ. Evaluated 400 queries with Ragas and reduced hallucinations by 22% and latency by 35%.</li><li>Deployed speaker identification with PyTorch and ECAPA-TDNN, reaching 94% accuracy across 250+ users. Built speech services with Whisper, Bark and Coqui TTS.</li><li>Improved satellite and atmospheric data ingestion throughput by 40% using asyncio, multithreading and MongoDB bulk writes.</li><!-- /shared:job0 --></ul>
                 <ul class="tags">
                   <li>PyTorch</li><li>ECAPA-TDNN</li><li>GraphRAG</li><li>FastAPI</li><li>Neo4j</li><li>Redis</li><li>Whisper</li><li>Docker</li>
                 </ul>
@@ -491,14 +495,9 @@
                   <h3>Machine Learning Engineer</h3>
                   <span class="exp__company">@ Azine Web Technologies</span>
                 </div>
-                <ul class="exp__bullets">
-                  <li><strong>AML adverse-media &amp; entity risk</strong> &mdash; architected a multi-source screening platform with PEP / SAN / KYB checks and a weighted 0&ndash;100 risk score across 30,000+ entities.</li>
-                  <li><strong>Compliance &amp; news intelligence</strong> &mdash; integrated 200+ OpenSanctions datasets and live news feeds with DistilBERT and SVM classifiers, increasing high-risk detection by 28% and reducing manual effort by 65%.</li>
-                  <li><strong>Real-time vision &amp; identity verification</strong> &mdash; deployed liveness detection, signature recognition, and barcode extraction APIs with YOLOv11, OpenCV, and FastAPI, achieving 95%+ field accuracy.</li>
-                  <li><strong>Automated data pipelines</strong> &mdash; built ETL scrapers across 150+ government portals with Selenium, BeautifulSoup, and PDFPlumber on 3-day cron cycles.</li>
-                </ul>
+                <ul class="exp__bullets" data-job="1"><!-- shared:job1 --><li>Built AML screening for 30,000+ entities using sanctions, adverse media and risk scores. Integrated 200+ OpenSanctions datasets and classified news with DistilBERT and SVM, improving high-risk detection by 28% and cutting manual review effort by 65%.</li><li>Deployed identity verification APIs and a YOLO11 barcode pipeline with over 95% field extraction accuracy. Automated data collection from 150+ government portals.</li><!-- /shared:job1 --></ul>
                 <ul class="tags">
-                  <li>DistilBERT</li><li>SVM</li><li>YOLOv11</li><li>OpenCV</li><li>FastAPI</li><li>MongoDB</li><li>Selenium</li>
+                  <li>DistilBERT</li><li>SVM</li><li>YOLO11</li><li>OpenCV</li><li>FastAPI</li><li>MongoDB</li><li>Selenium</li>
                 </ul>
               </div>
             </li>
@@ -514,12 +513,7 @@
                   <h3>AI/ML Intern</h3>
                   <span class="exp__company">@ Phoenix Labs Global</span>
                 </div>
-                <ul class="exp__bullets">
-                  <li><strong>Talk2DB</strong> &mdash; pioneered a natural-language-to-SQL/Mongo agent with FastAPI, Mem0 schema memory, and OpenAI, producing validated queries across PostgreSQL, MySQL, and MongoDB.</li>
-                  <li><strong>Road inspection vision</strong> &mdash; engineered a dual-camera pipeline processing PAVE and ROW footage with pavement distress classification and Rut Depth / IRI rating evaluation.</li>
-                  <li><strong>50-camera facial recognition</strong> &mdash; designed a real-time biometric engine for 50 concurrent CCTV feeds using RetinaFace, ArcFace, and Qdrant, with &lt;5 ms queries across 1M+ faces.</li>
-                  <li><strong>API orchestration gateway</strong> &mdash; managed 13+ FastAPI ML microservices with RBAC and anomaly detection, reducing false positives by 37%.</li>
-                </ul>
+                <ul class="exp__bullets" data-job="2"><!-- shared:job2 --><li>Built Talk2DB to translate natural language into validated PostgreSQL, MySQL and MongoDB queries. Connected 13+ ML services through a Django gateway and integrated anomaly detection that reduced false positives by 37%.</li><li>Processed two road inspection feeds with six YOLOv8 models. Built a facial recognition pipeline for 50 CCTV streams using RetinaFace, ArcFace and Qdrant.</li><!-- /shared:job2 --></ul>
                 <ul class="tags">
                   <li>FastAPI</li><li>Mem0</li><li>RetinaFace</li><li>ArcFace</li><li>Qdrant</li><li>Django</li>
                 </ul>
@@ -537,11 +531,7 @@
                   <h3>Machine Learning Intern</h3>
                   <span class="exp__company">@ Atharvo India</span>
                 </div>
-                <ul class="exp__bullets">
-                  <li><strong>Churn prediction</strong> &mdash; trained XGBoost and Random Forest models to 91% accuracy, contributing to a 15% reduction in retention costs.</li>
-                  <li><strong>NLP ticket classification</strong> &mdash; built a TF-IDF and Logistic Regression pipeline that improved ticket routing efficiency by 30%.</li>
-                  <li><strong>Digit recognition</strong> &mdash; assembled an end-to-end LeNet-5 TensorFlow pipeline with preprocessing, validation, and accuracy benchmarking.</li>
-                </ul>
+                <ul class="exp__bullets" data-job="3"><!-- shared:job3 --><li>Trained XGBoost and random forest models that predicted churn with 91% accuracy and reduced retention costs by 15%.</li><li>Improved support ticket routing efficiency by 30% with TF-IDF and logistic regression.</li><!-- /shared:job3 --></ul>
                 <ul class="tags">
                   <li>XGBoost</li><li>Random Forest</li><li>TF-IDF</li><li>TensorFlow</li><li>Scikit-learn</li>
                 </ul>
@@ -558,6 +548,42 @@
             <p class="section-lede">Selected systems I&rsquo;ve designed, built, or shipped. Open a case file for the architecture, constraints, and outcomes.</p>
           </header>
 
+          <!-- shared:projects --><h3 class="work-label">Personal projects</h3><div class="repos">
+  <article class="repo">
+    <div class="repo-meta"><span>Retrieval</span><span>36 tests passed</span></div>
+    <h4>Multi-tenant RAG</h4>
+    <p>Each customer searches a separate collection of IT tickets. FastAPI checks the tenant key before ChromaDB retrieves any text for Ollama.</p>
+    <details>
+      <summary>How it works</summary>
+      <ol><li>Tenant key</li><li>Collection</li><li>Local LLM</li></ol>
+      <p>A request for another tenant’s documents returns HTTP 403 before retrieval. The tests cover authorization, retrieval and prompt filtering with mocked generation. Separate scripts configure Phi-2 QLoRA training and ROUGE-L evaluation.</p>
+    </details>
+    <a class="repo-link" data-name="Multi-tenant RAG" href="https://github.com/abhish12345/rag-tenant-isolation-demo" target="_blank" rel="noopener noreferrer" aria-label="View Multi-tenant RAG on GitHub">View on GitHub ↗</a>
+  </article>
+  <article class="repo">
+    <div class="repo-meta"><span>Speech</span><span>10 languages</span></div>
+    <h4>Voicy</h4>
+    <p>Type a message and send translated speech into Google Meet or Microsoft Teams through a virtual microphone.</p>
+    <details>
+      <summary>How it works</summary>
+      <ol><li>Typed text</li><li>Translation</li><li>Audio stream</li></ol>
+      <p>FastAPI streams speech one clause at a time over WebSockets. An offline engine handles local synthesis and SQLite records latency. The project includes 28 tests.</p><a href="images/voicy.png"><img loading="lazy" src="images/voicy.png" width="900" height="700" alt="Voicy text input, voice, speed and pitch controls"></a>
+    </details>
+    <a class="repo-link" data-name="Voicy" href="https://github.com/abhish12345/Voicy" target="_blank" rel="noopener noreferrer" aria-label="View Voicy on GitHub">View on GitHub ↗</a>
+  </article>
+  <article class="repo">
+    <div class="repo-meta"><span>Automation</span><span>27+ job boards</span></div>
+    <h4>Job application automation</h4>
+    <p>Collect job listings from several platforms, remove duplicates and draft screening responses with local models.</p>
+    <details>
+      <summary>How it works</summary>
+      <ol><li>Playwright</li><li>MongoDB</li><li>Ollama</li></ol>
+      <p>Playwright collects listings from boards including Ashby, Greenhouse and Lever. MongoDB stores records, Qwen and Gemma draft responses, and DNS checks validate email domains.</p>
+    </details>
+    <a class="repo-link" data-name="Job application automation" href="https://github.com/abhish12345/job_applier" target="_blank" rel="noopener noreferrer" aria-label="View Job application automation on GitHub">View on GitHub ↗</a>
+  </article>
+</div>
+<h3 class="work-label">Professional case studies</h3><!-- /shared:projects -->
           <div class="projects-toolbar" data-reveal>
             <div class="filter-group" role="group" aria-label="Filter projects by discipline">
               <button class="filter is-active" type="button" data-project-filter="all" aria-pressed="true">all <span>6</span></button>
@@ -611,7 +637,7 @@
                 </svg>
                 <span class="visual-tag visual-tag--tl">CASE_005</span>
                 <span class="visual-tag visual-tag--tr">PRODUCTION SCALE</span>
-                <span class="visual-tag visual-tag--bl">15K+ QPS // 1.2K USERS</span>
+                <span class="visual-tag visual-tag--bl">15K+ queries/day // 1.2K USERS</span>
                 <span class="visual-tag visual-tag--br">EVALUATED W/ RAGAS</span>
               </div>
               <div class="project__body">
@@ -796,8 +822,8 @@
                 <p class="project__summary">Autonomous database querying engine using FastAPI, Mem0 schema memory, and LLMs. Converts ambiguous natural language questions into rigorously validated SQL and MongoDB aggregation queries across PostgreSQL, MySQL, and MongoDB.</p>
                 <ul class="project__metrics">
                   <li><strong>3</strong><span>DB engines</span></li>
-                  <li><strong>100%</strong><span>syntax validated</span></li>
-                  <li><strong>&lt;180ms</strong><span>generation</span></li>
+                  <li><strong>SQL</strong><span>validation</span></li>
+                  <li><strong>Mem0</strong><span>schema context</span></li>
                 </ul>
                 <div class="project__actions">
                   <button class="btn btn--ghost" type="button" data-case="case-talk2db">open case file <svg class="icon" aria-hidden="true"><use href="#i-folder"></use></svg></button>
@@ -880,22 +906,22 @@
 
                 </svg>
                 <span class="visual-tag visual-tag--tl">CASE_004</span>
-                <span class="visual-tag visual-tag--br">30% DEGRADATION</span>
+                <span class="visual-tag visual-tag--br">OCR FALLBACK</span>
               </div>
               <div class="project__body">
                 <div class="project__topline"><span>FILE_004 // INDUSTRY</span><span class="project__cat">VISION</span></div>
                 <h3>Document Intelligence</h3>
-                <p class="project__summary">Multi-country ID scanner using YOLOv11, PDF417 barcode decoding, and OCR fallback &mdash; 95%+ field accuracy under 30% image degradation from blur, rotation, or skew.</p>
+                <p class="project__summary">Multi-country ID scanner using YOLO11, PDF417 barcode decoding, and OCR fallback &mdash; 95%+ field accuracy.</p>
                 <ul class="project__metrics">
                   <li><strong>95%+</strong><span>field accuracy</span></li>
-                  <li><strong>30%</strong><span>degradation</span></li>
+                  <li><strong>OCR</strong><span>fallback</span></li>
                   <li><strong>1</strong><span>API pipeline</span></li>
                 </ul>
                 <div class="project__actions">
                   <button class="btn btn--ghost" type="button" data-case="case-document">open case file <svg class="icon" aria-hidden="true"><use href="#i-folder"></use></svg></button>
                 </div>
                 <ul class="tags">
-                  <li>YOLOv11</li><li>OpenCV</li><li>PaddleOCR</li><li>Tesseract</li><li>FastAPI</li>
+                  <li>YOLO11</li><li>OpenCV</li><li>PaddleOCR</li><li>Tesseract</li><li>FastAPI</li>
                 </ul>
               </div>
             </article>
@@ -1087,14 +1113,14 @@
         </div>
         <dl class="case-meta">
           <div><dt>Role</dt><dd>Python Developer (AI/ML)</dd></div>
-          <div><dt>Scale</dt><dd>15K+ QPS &middot; 1,200+ Users</dd></div>
+          <div><dt>Scale</dt><dd>15K+ queries/day &middot; 1,200+ Users</dd></div>
           <div><dt>Verification</dt><dd>400-query test set (Ragas)</dd></div>
           <div><dt>Impact</dt><dd>-22% Hallucinations &middot; -35% Latency</dd></div>
         </dl>
         <div class="case-dialog__body">
           <div class="case-section">
             <h3><span aria-hidden="true">//</span> the challenge</h3>
-            <p>Standard dense vector search suffered from context fragmentation when queries required multi-hop entity reasoning across disparate corporate documents. This resulted in factual hallucinations in 28% of complex enterprise queries and unacceptably high retrieval latency under concurrent user load.</p>
+            <p>Standard dense vector search suffered from context fragmentation when queries required multi-hop entity reasoning across disparate corporate documents. The team needed more reliable answers to questions spanning multiple documents while keeping search responsive.</p>
           </div>
           <div class="case-section">
             <h3><span aria-hidden="true">//</span> architecture &amp; pipeline</h3>
@@ -1115,7 +1141,7 @@
               <li><strong>Hybrid Retrieval Fusion:</strong> Unified dense semantic search (ChromaDB cosine similarity) with sparse keyword matching (BM25) to catch specific entity IDs and domain keywords.</li>
               <li><strong>Knowledge Graph Linking:</strong> Extracted entity-relationship triples into Neo4j, enabling multi-hop graph traversals that surface hidden contextual dependencies.</li>
               <li><strong>Async Queueing &amp; Workers:</strong> Containerized FastAPI microservices paired with Redis RQ workers to handle high-throughput query spikes without blocking the API gateway.</li>
-              <li><strong>Cross-Encoder Reranking:</strong> Scored candidate contexts with a fine-tuned cross-encoder, trimming prompt tokens by 40% while preserving crucial evidence.</li>
+              <li><strong>Cross-Encoder Reranking:</strong> Scored candidate contexts with a fine-tuned cross-encoder, prioritizing relevant evidence for the prompt.</li>
             </ul>
           </div>
           <div class="case-section">
@@ -1124,7 +1150,7 @@
               <li><strong>15K+</strong><span>daily queries handled smoothly</span></li>
               <li><strong>1,200+</strong><span>enterprise users served</span></li>
               <li><strong>-22%</strong><span>hallucination reduction via Ragas</span></li>
-              <li><strong>-35%</strong><span>query latency drop (P95 &lt; 140ms)</span></li>
+              <li><strong>-35%</strong><span>lower response latency</span></li>
             </ul>
           </div>
           <div class="case-section">
@@ -1217,7 +1243,7 @@
               <li><strong>Multi-source screening.</strong> Combined APC adverse media, PEP / SAN / KYB checks, and live news feeds into one entity record.</li>
               <li><strong>Classification layer.</strong> DistilBERT and SVM models handled crime, sentiment, and relevance classification before scoring.</li>
               <li><strong>Risk engine.</strong> A weighted 0&ndash;100 score blended source severity, recency, match confidence, and entity exposure so analysts could prioritise by risk rather than volume.</li>
-              <li><strong>Data pipelines.</strong> Selenium, BeautifulSoup, and PDFPlumber scraped and normalised data from 150+ government portals on three-day cron cycles.</li>
+              <li><strong>Data pipelines.</strong> Selenium, BeautifulSoup, and pdfplumber scraped and normalised data from 150+ government portals on three-day cron cycles.</li>
             </ul>
           </div>
           <div class="case-section">
@@ -1231,7 +1257,7 @@
           </div>
           <div class="case-section">
             <h3><span aria-hidden="true">//</span> stack</h3>
-            <ul class="tags"><li>DistilBERT</li><li>SVM</li><li>FastAPI</li><li>MongoDB</li><li>Selenium</li><li>BeautifulSoup</li><li>PDFPlumber</li></ul>
+            <ul class="tags"><li>DistilBERT</li><li>SVM</li><li>FastAPI</li><li>MongoDB</li><li>Selenium</li><li>BeautifulSoup</li><li>pdfplumber</li></ul>
           </div>
         </div>
         <div class="case-dialog__foot">
@@ -1253,8 +1279,8 @@
         <dl class="case-meta">
           <div><dt>Role</dt><dd>AI &amp; ML Intern</dd></div>
           <div><dt>Supported DBs</dt><dd>PostgreSQL, MySQL, MongoDB</dd></div>
-          <div><dt>Reliability</dt><dd>100% AST Syntax Validation</dd></div>
-          <div><dt>Latency</dt><dd>&lt; 180ms Query Synthesis</dd></div>
+          <div><dt>Reliability</dt><dd>Query syntax checks</dd></div>
+          <div><dt>Schema memory</dt><dd>Mem0</dd></div>
         </dl>
         <div class="case-dialog__body">
           <div class="case-section">
@@ -1318,7 +1344,7 @@
           <div class="case-section">
             <h3><span aria-hidden="true">//</span> system</h3>
             <ul class="case-list">
-              <li><strong>Voice embeddings.</strong> PyTorch and ECAPA-TDNN (Wav2Vec2) extract a compact speaker representation from short audio windows.</li>
+              <li><strong>Voice embeddings.</strong> PyTorch and ECAPA-TDNN extract a compact speaker representation from short audio windows.</li>
               <li><strong>Stateful enrollment.</strong> The service maintains a training and identification state per speaker, so new samples improve the profile without retraining a monolithic model.</li>
               <li><strong>Vector matching.</strong> ChromaDB stores and queries speaker embeddings; the closest match is returned with a confidence score for the calling application.</li>
               <li><strong>Deployment.</strong> FastAPI microservices and Docker keep the audio pipeline isolated, reproducible, and straightforward to scale.</li>
@@ -1369,7 +1395,7 @@
           <div class="case-section">
             <h3><span aria-hidden="true">//</span> system</h3>
             <ul class="case-list">
-              <li><strong>Detection.</strong> A custom YOLOv11 model locates the document and field regions before any OCR runs.</li>
+              <li><strong>Detection.</strong> A custom YOLO11 model locates the document and field regions before any OCR runs.</li>
               <li><strong>Preprocessing.</strong> OpenCV handles deskew, rotation, blur, contrast, and perspective correction.</li>
               <li><strong>Barcode first.</strong> PDF417 decoding is the primary path for supported IDs, with PaddleOCR and Tesseract fallback for missing or unreadable fields.</li>
               <li><strong>API delivery.</strong> FastAPI exposes a single extraction endpoint with structured field output for downstream identity verification.</li>
@@ -1379,14 +1405,14 @@
             <h3><span aria-hidden="true">//</span> outcomes</h3>
             <div class="case-metrics">
               <div><strong>95%+</strong><span>field accuracy</span></div>
-              <div><strong>30%</strong><span>image degradation</span></div>
+              <div><strong>OCR</strong><span>fallback</span></div>
               <div><strong>Multi</strong><span>country formats</span></div>
               <div><strong>2</strong><span>OCR fallbacks</span></div>
             </div>
           </div>
           <div class="case-section">
             <h3><span aria-hidden="true">//</span> stack</h3>
-            <ul class="tags"><li>YOLOv11</li><li>OpenCV</li><li>PaddleOCR</li><li>Tesseract</li><li>FastAPI</li><li>Python</li></ul>
+            <ul class="tags"><li>YOLO11</li><li>OpenCV</li><li>PaddleOCR</li><li>Tesseract</li><li>FastAPI</li><li>Python</li></ul>
           </div>
         </div>
         <div class="case-dialog__foot">
@@ -1396,6 +1422,6 @@
       </div>
     </dialog>
 
-    <script src="hacker.js?v=2.2" defer onerror="document.documentElement.classList.remove('js')"></script>
+    <script src="hacker.js?v=3.0" defer onerror="document.documentElement.classList.remove('js')"></script>
   </body>
 </html>

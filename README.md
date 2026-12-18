@@ -62,7 +62,7 @@ Hacker Mode lives on a separate page so the clean portfolio stays the default an
 
 The page currently ships with `<meta name="robots" content="noindex, follow">` so it can be reviewed before being indexed. To make it discoverable, remove that meta tag from `hacker.html` and add the URL to `sitemap.xml`.
 
-Content is duplicated between `index.html` and `hacker.html`, so update both when a role, project, or metric changes.
+Edit the shared job descriptions, personal projects and skills in `sync.py`, then run `python sync.py` and commit both generated HTML pages. Navigation, role dates and the six case studies remain in each HTML file. The site serves static HTML without Python. Common styles and experience calculations are in `portfolio.css` and `portfolio.js`. Review the tenure calculation when employment changes.
 
 ## Project structure
 
@@ -121,7 +121,7 @@ Any static host works as well — the site has no server-side dependencies.
 - JetBrains Mono is self-hosted as a 31 KB variable font for Hacker Mode.
 - Logo is a transparent WebP recolored to the site's cyan/violet palette.
 - Social preview is a 1200 Ã— 630 JPEG at about 60 KB.
-- RÃ©sumÃ© is a compact two-page PDF at about 7 KB.
+- The two-page résumé lives in `images/Abhishek_Kumar_CV.pdf` and is shared by both interfaces.
 
 ## License and content
 

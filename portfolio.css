@@ -1,0 +1,21 @@
+.intro-line { color:#cbd5e1; max-width:43ch; margin:0 0 1.5rem; line-height:1.65 }
+.copy-address { background:none; color:#7dd3fc; border:0; cursor:pointer; font:inherit; padding:.65rem 0 }
+.copy-address[hidden] {display:none}
+#projects { --ink:#7dd3fc; --panel:#0c172a; --edge:#283e5d; --muted:#c8d6e9 }
+#projects.section { --ink:#58ffbd; --panel:#071611; --edge:#1c4538; --muted:#bad2c8 }
+.work-label { margin:2.1rem 0 1.15rem; color:#f3f7ff; font-size:clamp(1.15rem,2vw,1.5rem); text-align:left }
+.repos { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); align-items:start; gap:1rem; margin-bottom:3.5rem }
+.repo { background:var(--panel); padding:clamp(1rem,2vw,1.55rem); border:1px solid var(--edge); border-radius:16px; text-align:left; display:flex; flex-direction:column; min-height:100%; color:var(--muted) }
+.section .repo { border-radius:5px }
+.repo-meta { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.4rem; color:var(--ink); font:600 .78rem/1.4 monospace }
+.repo h4 { margin:1.2rem 0 .65rem; color:#fff; font-size:1.22rem; line-height:1.35 }
+.repo p { font-size:.94rem; line-height:1.65; color:var(--muted); margin:0 0 .7rem }
+.repo summary,.repo-link { color:var(--ink); cursor:pointer; font-size:.91rem; font-weight:600; padding:.7rem 0; min-height:44px; line-height:1.5 }
+.repo summary { display:list-item }
+.repo-link { margin-top:0; border-top:1px solid var(--edge); padding-bottom:0 }
+.repo details { margin-top:auto; margin-bottom:1rem }
+.repo ol { list-style:none; padding:0; margin:.45rem 0 1rem; display:flex; flex-wrap:wrap; gap:.35rem; color:var(--ink); font: .85rem/1.65 monospace }
+.repo li+li:before { content:"→ "; color:var(--muted) }
+.repo img {width:100%;height:auto;border-radius:6px}
+.repo :focus-visible,.copy-address:focus-visible {outline:2px solid var(--ink,#7dd3fc); outline-offset:3px}
+@media(max-width:960px){.repos{grid-template-columns:1fr}.repo{min-height:0}.intro-line{margin-inline:auto}}

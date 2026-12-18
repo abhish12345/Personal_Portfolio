@@ -754,8 +754,8 @@
         '<tr><td>whoami</td><td>Display engineer profile, experience, and background</td></tr>' +
         '<tr><td>skills</td><td>List AI/ML technical skills across Vision, Speech, NLP, and GenAI</td></tr>' +
         '<tr><td>projects / ls</td><td>Showcase 6 production case files with direct open links</td></tr>' +
-        '<tr><td>run rag-eval</td><td>Execute Ragas golden benchmark test on Enterprise GraphRAG</td></tr>' +
-        '<tr><td>cat resume</td><td>View ATS 100/100 resume summary and download dossier PDF</td></tr>' +
+        '<tr><td>run rag-eval</td><td>Review the Ragas evaluation for Enterprise GraphRAG</td></tr>' +
+        '<tr><td>cat resume</td><td>Read the résumé summary and download the PDF</td></tr>' +
         '<tr><td>audio</td><td>Toggle synthesized mechanical keyboard audio feedback</td></tr>' +
         '<tr><td>contact</td><td>Display direct communication channels (email, phone, LinkedIn)</td></tr>' +
         '<tr><td>clear</td><td>Clear the terminal output buffer</td></tr>' +
@@ -763,8 +763,8 @@
       );
     } else if (root === "whoami") {
       appendTerminalOutput(
-        '<span class="term-green">ABHISHEK KUMAR</span> &mdash; AI Native Developer &amp; AI/ML Engineer<br>' +
-        '<span class="term-muted">Experience:</span> 2.8+ years deploying production AI systems (Softel Solutions, Azine Web, Phoenix Labs, Atharvo).<br>' +
+        '<span class="term-green">ABHISHEK KUMAR</span> &mdash; AI &amp; Machine Learning Engineer<br>' +
+        '<span class="term-muted">Experience:</span> ' + document.querySelector('[data-tenure]').textContent + ' years including internships (Softel Solutions, Azine Web, Phoenix Labs, Atharvo).<br>' +
         '<span class="term-muted">Core Focus:</span> Speech Biometrics, Document Intelligence, GraphRAG &amp; Agentic AI workflows.<br>' +
         '<span class="term-muted">Location:</span> Noida, India &middot; Available for high-impact AI Engineering roles.'
       );
@@ -773,20 +773,24 @@
         '<table class="term-table">' +
         '<tr><td>Audio &amp; Speech:</td><td>Wav2Vec2 &middot; ECAPA-TDNN &middot; Whisper &middot; Bark/Coqui TTS &middot; Speaker Diarization</td></tr>' +
         '<tr><td>Generative AI:</td><td>Enterprise RAG &middot; GraphRAG (Neo4j) &middot; LangChain &middot; Mem0 &middot; Vector Embeddings</td></tr>' +
-        '<tr><td>Computer Vision:</td><td>YOLOv11/v8 &middot; OpenCV &middot; RetinaFace &middot; ArcFace &middot; PaddleOCR &middot; Tesseract</td></tr>' +
+        '<tr><td>Computer Vision:</td><td>YOLO11/v8 &middot; OpenCV &middot; RetinaFace &middot; ArcFace &middot; PaddleOCR &middot; Tesseract</td></tr>' +
         '<tr><td>Machine Learning:</td><td>PyTorch &middot; Scikit-learn &middot; DistilBERT &middot; SVM &middot; XGBoost &middot; Random Forest</td></tr>' +
         '<tr><td>DevOps &amp; Data:</td><td>FastAPI &middot; Docker &middot; ChromaDB &middot; Qdrant &middot; Redis RQ &middot; MongoDB &middot; AWS</td></tr>' +
         '</table>'
       );
     } else if (root === "projects" || root === "ls") {
       appendTerminalOutput(
+        '<span class="term-cyan">PERSONAL PROJECTS</span><br>' +
+        Array.from(document.querySelectorAll('.repo-link'), function (link) {
+          return '<a class="term-green" target="_blank" rel="noopener noreferrer" href="' + link.href + '">' + link.dataset.name + '</a><br>';
+        }).join('') +
         '<span class="term-cyan">PRODUCTION CASE FILES:</span><br>' +
-        '&bull; <a href="#case-graphrag" class="term-green" data-case="case-graphrag"><b>[CASE_005]</b> Enterprise Hybrid RAG &amp; GraphRAG Platform</a> &mdash; 15K+ QPS, -22% hallucinations<br>' +
+        '&bull; <a href="#case-graphrag" class="term-green" data-case="case-graphrag"><b>[CASE_005]</b> Enterprise Hybrid RAG &amp; GraphRAG Platform</a> &mdash; 15K+ queries/day, -22% hallucinations<br>' +
         '&bull; <a href="#case-roadvision" class="term-green" data-case="case-roadvision"><b>[CASE_001]</b> RoadVision-AI</a> &mdash; 6 parallel YOLOv8 models for NSV road surveys<br>' +
         '&bull; <a href="#case-talk2db" class="term-green" data-case="case-talk2db"><b>[CASE_006]</b> Talk2DB: Autonomous NL-to-Query Agent</a> &mdash; Mem0 schema memory across SQL &amp; Mongo<br>' +
         '&bull; <a href="#case-speaker" class="term-green" data-case="case-speaker"><b>[CASE_003]</b> Real-Time Speaker ID</a> &mdash; 94% accuracy across 250+ speakers (ECAPA-TDNN)<br>' +
         '&bull; <a href="#case-aml" class="term-green" data-case="case-aml"><b>[CASE_002]</b> AML Risk Intelligence</a> &mdash; 30K+ entities screened across 200+ sanctions datasets<br>' +
-        '&bull; <a href="#case-document" class="term-green" data-case="case-document"><b>[CASE_004]</b> Document Intelligence</a> &mdash; 95%+ field accuracy with YOLOv11 &amp; PDF417 barcodes'
+        '&bull; <a href="#case-document" class="term-green" data-case="case-document"><b>[CASE_004]</b> Document Intelligence</a> &mdash; 95%+ field accuracy with YOLO11 &amp; PDF417 barcodes'
       );
       $$(".terminal-screen [data-case]").forEach(function (btn) {
         btn.addEventListener("click", function (e) {
@@ -795,38 +799,15 @@
         });
       });
     } else if (root === "run" && parts[1] === "rag-eval") {
-      appendTerminalOutput('<span class="term-amber">Executing Ragas evaluation suite against 400-query golden test set...</span>');
-      var progressSteps = [
-        "[==>------------------]  15% | Fetching ground-truth contexts from Neo4j & ChromaDB...",
-        "[=======>--------------]  42% | Calculating Faithfulness & Context Recall vectors...",
-        "[===============>------]  78% | Measuring Answer Relevance & Latency percentiles...",
-        "[====================] 100% | RAGAS EVALUATION COMPLETED SUCCESSFULLY."
-      ];
-      var stepIdx = 0;
-      var interval = window.setInterval(function () {
-        if (stepIdx < progressSteps.length) {
-          appendTerminalOutput('<span class="term-muted">' + progressSteps[stepIdx] + '</span>');
-          SoundFX.playKeyClick();
-          stepIdx++;
-        } else {
-          window.clearInterval(interval);
-          appendTerminalOutput(
-            '<table class="term-table">' +
-            '<tr><td>Faithfulness:</td><td><span class="term-green">0.942</span> (High context groundedness)</td></tr>' +
-            '<tr><td>Answer Relevance:</td><td><span class="term-green">0.921</span> (Direct query alignment)</td></tr>' +
-            '<tr><td>Context Recall:</td><td><span class="term-green">0.894</span> (Multi-hop graph coverage)</td></tr>' +
-            '<tr><td>Hallucination Rate:</td><td><span class="term-green">-22.4%</span> vs vanilla baseline</td></tr>' +
-            '<tr><td>P95 Latency:</td><td><span class="term-green">112ms</span> (Redis RQ cache active)</td></tr>' +
-            '</table>'
-          );
-          SoundFX.playCommandBlip();
-        }
-      }, 350);
+      appendTerminalOutput(
+        '<span class="term-cyan">GraphRAG evaluation summary · Softel</span><br>' +
+        '400 queries evaluated with Ragas. Reported improvements: 22% fewer hallucinations and 35% lower latency.<br>' +
+        'Platform usage: 15,000+ queries per day across 1,200+ users.'
+      );
     } else if (root === "cat" && parts[1] === "resume") {
       appendTerminalOutput(
-        '<span class="term-cyan">ABHISHEK KUMAR &mdash; ATS 100/100 AUDITED DOSSIER</span><br>' +
-        '&bull; Native Vector PDF &middot; 7.45 KB &middot; 2 Full Pages &middot; 798 Words<br>' +
-        '&bull; Verified on ATS engines: Contact (10/10), Keywords (15/15), Verbs (10/10), Metrics (10/10)<br>' +
+        '<span class="term-cyan">Abhishek Kumar · AI &amp; Machine Learning Engineer</span><br>' +
+        'Generative AI, Python backend, speech and computer vision · Two-page PDF<br>' +
         '<span class="term-green">&rarr; <a href="images/Abhishek_Kumar_CV.pdf" target="_blank" download class="term-green" style="text-decoration: underline;">Download Abhishek_Kumar_CV.pdf</a></span>'
       );
     } else if (root === "audio") {
@@ -1822,7 +1803,7 @@
       // Bots often fill hidden fields. Pretend the message worked and never send.
       if (honeypot && String(honeypot.value).trim() !== "") {
         showStatus(
-          "> transmission complete. message received — I'll respond within 24 hours.",
+          "> request submitted. delivery unconfirmed. email me for confirmation.",
           "success"
         );
         form.reset();
@@ -1845,7 +1826,7 @@
         .then(function () {
           form.reset();
           showStatus(
-            "> transmission complete. message received — I'll respond within 24 hours.",
+            "> request submitted. delivery unconfirmed. email me for confirmation.",
             "success"
           );
 
@@ -1871,7 +1852,7 @@
             form.submit();
             form.reset();
             showStatus(
-              "> transmission complete. message received — I'll respond within 24 hours.",
+              "> request submitted. delivery unconfirmed. email me for confirmation.",
               "success"
             );
             statusResetTimer = window.setTimeout(function () {

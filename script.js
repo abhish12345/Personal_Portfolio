@@ -275,10 +275,10 @@
 
   if (typedText) {
     var phrases = [
-      "Machine Learning & AI Engineer",
+      "AI & Machine Learning Engineer",
       "Speech & Audio AI Specialist",
       "RAG & LLM Developer",
-      "Problem Solver"
+      "Python Backend Engineer"
     ];
     var phraseIndex = 0;
     var characterIndex = 0;
@@ -431,7 +431,7 @@
         filterPills.forEach(function (p) {
           var active = p === pill;
           p.classList.toggle("is-active", active);
-          p.setAttribute("aria-selected", String(active));
+          p.setAttribute("aria-pressed", String(active));
         });
 
         projectCards.forEach(function (card) {
@@ -537,7 +537,7 @@
 
       // Bots often fill hidden fields. Pretend the message worked and never send.
       if (honeypot && String(honeypot.value).trim() !== "") {
-        showStatus("Message sent successfully. I'll get back to you soon.", "success");
+        showStatus("Message submitted. For confirmation, please contact me by email.", "success");
         form.reset();
         return;
       }
@@ -558,7 +558,7 @@
         .then(function () {
           form.reset();
           showStatus(
-            "Message sent successfully. I'll get back to you soon.",
+            "Message submitted. For confirmation, please contact me by email.",
             "success"
           );
 
@@ -584,7 +584,7 @@
             form.submit();
             form.reset();
             showStatus(
-              "Message sent successfully. I'll get back to you soon.",
+              "Message submitted. For confirmation, please contact me by email.",
               "success"
             );
             statusResetTimer = window.setTimeout(function () {
