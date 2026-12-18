@@ -7,16 +7,21 @@
   });
   const copy = document.querySelector('.copy-address');
   if (copy && navigator.clipboard) {
+    const status = document.querySelector('.copy-status');
+    let timer;
     copy.hidden = false;
     copy.addEventListener('click', async () => {
       const email = document.querySelector('.email-body a[href^="mailto:"]').href.slice(7);
       try {
         await navigator.clipboard.writeText(email);
-        copy.textContent = 'Email copied';
+        copy.dataset.result = 'success';
+        status.textContent = 'Email copied';
       } catch {
-        copy.textContent = 'Copy manually';
+        copy.dataset.result = 'error';
+        status.textContent = 'Copy failed. Select the email address manually.';
       }
-      setTimeout(() => { copy.textContent = 'Copy email'; }, 2500);
+      clearTimeout(timer);
+      timer = setTimeout(() => { delete copy.dataset.result; status.textContent = ''; }, 2500);
     });
   }
 })();

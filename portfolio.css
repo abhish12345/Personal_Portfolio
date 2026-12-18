@@ -5,8 +5,8 @@
 .email-body a { color:inherit }
 .email-body a:hover { text-decoration:underline }
 .copy-address {
-  display:inline-flex; align-items:center; gap:6px; min-height:32px;
-  margin:-7px -5px -3px 0; padding:4px 9px; border-radius:8px;
+  display:inline-flex; align-items:center; justify-content:center; width:34px; height:34px;
+  margin:-7px -5px -3px 0; padding:0; border-radius:8px;
   border:1px solid #38bdf83d; background:#38bdf810; color:#7dd3fc;
   cursor:pointer; font:600 .74rem/1.2 Montserrat,sans-serif;
 }
@@ -16,6 +16,9 @@
   border:1px solid currentColor; border-radius:2px; box-shadow:-3px -3px 0 -1px #101d30,-3px -3px currentColor;
 }
 @media(max-width:400px){.email-card p{font-size:clamp(.71rem,3.55vw,.84rem)}}
+.copy-address[data-result]::before { margin:0; box-shadow:none; border:0; width:auto; height:auto; font-size:17px }
+.copy-address[data-result="success"]::before { content:"?"; color:#60efb3 }
+.copy-address[data-result="error"]::before { content:"!"; color:#ff9b99 }
 .copy-address[hidden] {display:none}
 #projects { --ink:#7dd3fc; --panel:#0c172a; --edge:#283e5d; --muted:#c8d6e9 }
 #projects.section { --ink:#58ffbd; --panel:#071611; --edge:#1c4538; --muted:#bad2c8 }
