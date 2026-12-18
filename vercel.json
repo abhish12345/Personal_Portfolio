@@ -86,5 +86,18 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "abhi-portfolio-green.vercel.app"
+        }
+      ],
+      "destination": "https://www.abhishekpandey.xyz/:path*",
+      "permanent": true
+    }
   ]
 }

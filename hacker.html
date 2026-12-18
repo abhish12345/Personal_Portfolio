@@ -14,12 +14,13 @@
     <meta property="og:site_name" content="Abhishek Kumar &mdash; Hacker Mode">
     <meta property="og:title" content="Abhishek Kumar // AI &amp; Machine Learning Engineer &mdash; Hacker Mode">
     <meta property="og:description" content="Explore Abhishek Kumar’s Python and AI projects, tenant isolation tests, speech tools and GraphRAG evaluation in a browser terminal.">
-    <meta property="og:url" content="https://abhi-portfolio-green.vercel.app/hacker">
-    <meta property="og:image" content="https://abhi-portfolio-green.vercel.app/images/og-cover.jpg?v=6">
+    <meta property="og:url" content="https://www.abhishekpandey.xyz/hacker">
+    <meta property="og:image" content="https://www.abhishekpandey.xyz/images/og-cover.jpg?v=6">
+    <meta name="twitter:image:alt" content="Abhishek Kumar, AI and Machine Learning Engineer">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Abhishek Kumar // AI &amp; Machine Learning Engineer &mdash; Hacker Mode">
     <meta name="twitter:description" content="Explore Abhishek Kumar’s Python and AI projects, tenant isolation tests, speech tools and GraphRAG evaluation in a browser terminal.">
-    <meta name="twitter:image" content="https://abhi-portfolio-green.vercel.app/images/og-cover.jpg?v=6">
+    <meta name="twitter:image" content="https://www.abhishekpandey.xyz/images/og-cover.jpg?v=6">
 
     <link rel="icon" type="image/x-icon" href="images/favicon.ico?v=6">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=6">
@@ -35,8 +36,8 @@
         "name": "Abhishek Kumar",
         "jobTitle": "AI/ML Engineer",
         "description": "AI/ML engineer building production speech, vision, and generative AI systems.",
-        "url": "https://abhi-portfolio-green.vercel.app/",
-        "image": "https://abhi-portfolio-green.vercel.app/images/og-cover.jpg?v=6",
+        "url": "https://www.abhishekpandey.xyz/",
+        "image": "https://www.abhishekpandey.xyz/images/og-cover.jpg?v=6",
         "email": "mailto:abhishekkumarnwd71@gmail.com",
         "telephone": "+91-94318-53882",
         "address": {
@@ -68,7 +69,7 @@
       }
     </script>
     <link rel="stylesheet" href="portfolio.css">
-    <script src="portfolio.js" defer></script>
+    <script src="portfolio.js?v=4" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -158,7 +159,7 @@
             <li><a class="nav-link" href="#contact"><span>05</span>contact</a></li>
           </ul>
           <div class="nav-drawer__foot">
-            <a class="recruiter-link" href="index.html">Recruiter Mode <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+            <a class="recruiter-link" href="/">Recruiter Mode <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
             <p>clean layout &middot; same experience &middot; no terminal</p>
           </div>
         </div>
@@ -169,7 +170,7 @@
             <span class="palette-trigger__label">cmd</span>
             <kbd>Ctrl K</kbd>
           </button>
-          <a class="recruiter-link recruiter-link--nav" href="index.html">
+          <a class="recruiter-link recruiter-link--nav" href="/">
             <span class="recruiter-link__dot" aria-hidden="true"></span>Recruiter Mode
           </a>
         </div>
@@ -201,7 +202,7 @@
             <div class="hero-actions" data-reveal>
               <a class="btn btn--primary" href="#projects"><span aria-hidden="true">$</span> ls ./projects <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
               <a class="btn btn--ghost" href="images/Abhishek_Kumar_CV.pdf" download="Abhishek_Kumar_CV.pdf"><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg> download cv</a>
-              <a class="btn btn--text" href="index.html">Recruiter Mode <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+              <a class="btn btn--text" href="/">Recruiter Mode <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
             </div>
             <dl class="hero-stats" data-reveal>
               <div><dt>Years total</dt><dd data-tenure>2.5+</dd></div>
@@ -989,7 +990,7 @@
                 <span>~/contact/new_message.sh</span>
                 <span class="panel-bar__tag">ENCRYPTED</span>
               </div>
-              <form id="contact-form" name="submit-to-google-sheet" aria-describedby="form-note">
+              <form id="contact-form" method="post" action="/api/contact" name="submit-to-google-sheet" aria-describedby="form-note">
                 <div class="field">
                   <label for="name">name</label>
                   <div class="field__control"><span aria-hidden="true">&gt;</span><input id="name" type="text" name="Name" placeholder="your name" autocomplete="name" maxlength="100" required></div>
@@ -1006,11 +1007,11 @@
                   <label for="website">Leave this field empty</label>
                   <input id="website" type="text" name="Website" tabindex="-1" autocomplete="off">
                 </div>
-                <p class="form-note" id="form-note">Delivered to my inbox through Google Apps Script. No data is stored on this site.</p>
+                <p class="form-note" id="form-note">Messages are collected through Google Sheets. You can also email me directly.</p>
                 <noscript>
                   <p class="form-note form-note--warning">JavaScript is disabled, so this form cannot send. Email <a href="mailto:abhishekkumarnwd71@gmail.com">abhishekkumarnwd71@gmail.com</a> directly.</p>
                 </noscript>
-                <button class="btn btn--primary btn--full" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg> transmit message</button>
+                <button class="btn btn--primary btn--full" type="submit" disabled><svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg> transmit message</button>
               </form>
               <p id="msg" class="form-status" role="status" aria-live="polite"></p>
             </div>
@@ -1035,7 +1036,7 @@
             <a href="#experience">experience</a>
             <a href="#projects">projects</a>
             <a href="#contact">contact</a>
-            <a href="index.html">recruiter mode</a>
+            <a href="/">recruiter mode</a>
           </nav>
           <div class="footer-controls" role="group" aria-label="Display controls">
             <button class="fx-toggle" type="button" data-toggle="matrix" aria-pressed="false"><span class="fx-toggle__led" aria-hidden="true"></span>matrix: off</button>
@@ -1412,6 +1413,6 @@
       </div>
     </dialog>
 
-    <script src="hacker.js?v=3.0" defer onerror="document.documentElement.classList.remove('js')"></script>
+    <script src="hacker.js?v=4" defer onerror="document.documentElement.classList.remove('js')"></script>
   </body>
 </html>

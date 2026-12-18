@@ -108,9 +108,6 @@
 
   SoundFX.init();
 
-  var CONTACT_ENDPOINT =
-    "https://script.google.com/macros/s/AKfycbwFW7P2FEHgIbzFCveV87XkPJk75qKnA51Dvpd3Ehy7NPnHPzypKFHRxWFRBmA0xRXj_g/exec";
-
   var motionQuery = window.matchMedia
     ? window.matchMedia("(prefers-reduced-motion: reduce)")
     : null;
@@ -1186,7 +1183,7 @@
     } else if (action === "matrix" || action === "crt" || action === "audio") {
       toggleFx(action);
     } else if (action === "recruiter") {
-      window.location.href = "index.html";
+      window.location.href = "/";
     } else if (action === "top") {
       window.setTimeout(function () {
         goTo("#top");
@@ -1769,112 +1766,6 @@
       });
     });
   }
-
-  /* -----------------------------------------------------------------------
-     Contact form
-     ----------------------------------------------------------------------- */
-
-  var form = document.getElementById("contact-form");
-  var formStatus = document.getElementById("msg");
-
-  if (form && formStatus) {
-    var submitButton = form.querySelector('button[type="submit"]');
-    var honeypot = form.elements.namedItem("Website");
-    var statusResetTimer = null;
-
-    var showStatus = function (message, type) {
-      window.clearTimeout(statusResetTimer);
-      formStatus.textContent = message;
-      formStatus.classList.remove("is-success", "is-error");
-
-      if (type) {
-        formStatus.classList.add("is-" + type);
-      }
-    };
-
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-
-      if (!form.checkValidity()) {
-        form.reportValidity();
-        return;
-      }
-
-      // Bots often fill hidden fields. Pretend the message worked and never send.
-      if (honeypot && String(honeypot.value).trim() !== "") {
-        showStatus(
-          "> request submitted. delivery unconfirmed. email me for confirmation.",
-          "success"
-        );
-        form.reset();
-        return;
-      }
-
-      showStatus("> transmitting message...", null);
-
-      if (submitButton) {
-        submitButton.disabled = true;
-      }
-      form.setAttribute("aria-busy", "true");
-
-      window
-        .fetch(CONTACT_ENDPOINT, {
-          method: "POST",
-          body: new FormData(form),
-          mode: "no-cors"
-        })
-        .then(function () {
-          form.reset();
-          showStatus(
-            "> request submitted. delivery unconfirmed. email me for confirmation.",
-            "success"
-          );
-
-          statusResetTimer = window.setTimeout(function () {
-            showStatus("", null);
-          }, 8000);
-        })
-        .catch(function (error) {
-          console.error("Contact form error, attempting fallback:", error);
-          try {
-            var iframeName = "hidden_contact_iframe_hacker";
-            var iframe = document.getElementById(iframeName);
-            if (!iframe) {
-              iframe = document.createElement("iframe");
-              iframe.id = iframeName;
-              iframe.name = iframeName;
-              iframe.style.display = "none";
-              document.body.appendChild(iframe);
-            }
-            form.action = CONTACT_ENDPOINT;
-            form.method = "POST";
-            form.target = iframeName;
-            form.submit();
-            form.reset();
-            showStatus(
-              "> request submitted. delivery unconfirmed. email me for confirmation.",
-              "success"
-            );
-            statusResetTimer = window.setTimeout(function () {
-              showStatus("", null);
-            }, 8000);
-          } catch (fallbackErr) {
-            console.error("Contact fallback error:", fallbackErr);
-            showStatus(
-              "> transmission failed. email abhishekkumarnwd71@gmail.com directly.",
-              "error"
-            );
-          }
-        })
-        .finally(function () {
-          if (submitButton) {
-            submitButton.disabled = false;
-          }
-          form.removeAttribute("aria-busy");
-        });
-    });
-  }
-
   /* -----------------------------------------------------------------------
      Start canvas effects
      ----------------------------------------------------------------------- */

@@ -4,7 +4,7 @@ A fast, accessible portfolio for a Machine Learning & AI Engineer working across
 
 The default page is a clean, recruiter-friendly single-page site. An optional **Hacker Mode** adds a fully interactive, terminal-inspired experience without replacing the default.
 
-**Live site:** [abhi-portfolio-green.vercel.app](https://abhi-portfolio-green.vercel.app)
+**Live site:** [www.abhishekpandey.xyz](https://www.abhishekpandey.xyz)
 
 ![Portfolio preview](images/og-cover.jpg)
 
@@ -46,7 +46,7 @@ python -m http.server 8765
 
 Then open [http://localhost:8765](http://localhost:8765).
 
-Opening `index.html` directly also works for layout checks, but a local server is recommended so fonts, images, and the contact endpoint behave like production.
+Opening `index.html` directly also works for layout checks, but a static server only previews the pages.
 
 ## Hacker Mode
 
@@ -95,13 +95,7 @@ The original `background.png`, `Mobile_bg.png`, and `Logo.jpg` source images are
 
 ## Contact form
 
-The form posts to a Google Apps Script web app. The endpoint is defined near the top of [`script.js`](script.js) and [`hacker.js`](hacker.js):
-
-```js
-var CONTACT_ENDPOINT = "https://script.google.com/macros/s/.../exec";
-```
-
-To use your own inbox, replace that URL in both files with your Apps Script deployment. The form supports a honeypot field and displays a direct email fallback if the request fails.
+Both forms post JSON to the Vercel function in `api/contact.js`. Set `CONTACT_ENDPOINT` to override the existing Apps Script deployment. The script must acknowledge a saved submission with JSON such as `{"result":"success"}` or plain text `success`. Acknowledgement confirms acceptance by the script, not inbox delivery. Run `vercel dev` to test the API locally.
 
 ## Deployment
 
@@ -111,8 +105,6 @@ The site is designed for Vercel:
 2. Import the repository at [vercel.com/new](https://vercel.com/new).
 3. Keep the framework preset as **Other** and leave the build command empty.
 4. Deploy; Vercel serves the static files from the repository root. Both `index.html` and `hacker.html` are deployed, and Hacker Mode stays `noindex` until its robots meta tag is removed.
-
-Any static host works as well — the site has no server-side dependencies.
 
 ## Asset notes
 

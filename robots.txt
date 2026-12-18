@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abhi-portfolio-green.vercel.app/sitemap.xml
+Sitemap: https://www.abhishekpandey.xyz/sitemap.xml

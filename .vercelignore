@@ -4,3 +4,6 @@ images/background.png
 images/Mobile_bg.png
 images/Logo.jpg
 README.md
+sync.py
+*.log
+tests/
