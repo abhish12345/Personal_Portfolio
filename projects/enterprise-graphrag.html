@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enterprise GraphRAG with Neo4j and ChromaDB | Abhishek Kumar</title>
+  <meta name="description" content="How Abhishek Kumar combined BM25, vector search and graph traversal for 15,000 daily queries, then evaluated answers on 400 queries.">
+  <link rel="canonical" href="https://www.abhishekpandey.xyz/projects/enterprise-graphrag">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Enterprise GraphRAG with Neo4j and ChromaDB">
+  <meta property="og:description" content="How Abhishek Kumar combined BM25, vector search and graph traversal for 15,000 daily queries, then evaluated answers on 400 queries.">
+  <meta property="og:url" content="https://www.abhishekpandey.xyz/projects/enterprise-graphrag">
+  <meta property="og:image" content="https://www.abhishekpandey.xyz/images/og-cover.jpg?v=6">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/images/favicon.ico">
+  <link rel="stylesheet" href="/projects/case.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Enterprise GraphRAG with Neo4j and ChromaDB",
+  "description": "How Abhishek Kumar combined BM25, vector search and graph traversal for 15,000 daily queries, then evaluated answers on 400 queries.",
+  "mainEntityOfPage": "https://www.abhishekpandey.xyz/projects/enterprise-graphrag",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.abhishekpandey.xyz/#person",
+    "name": "Abhishek Kumar",
+    "url": "https://www.abhishekpandey.xyz/"
+  }
+}
+  </script>
+</head>
+<body>
+  <header><a href="/">Abhishek Kumar</a><a href="/#projects">All projects</a></header>
+  <main>
+    <article>
+      <small>Engineering case study · Softel Solutions</small>
+      <h1>Enterprise GraphRAG with Neo4j and ChromaDB</h1>
+      <p>By <a href="/#about">Abhishek Kumar</a> · AI &amp; Machine Learning Engineer</p>
+      <dl>
+        <div><dt>queries per day</dt><dd>15,000+</dd></div>
+        <div><dt>users</dt><dd>1,200+</dd></div>
+        <div><dt>evaluation queries</dt><dd>400</dd></div>
+      </dl>
+      <h2>Why search needed three signals</h2>
+      <p>A search for an exact entity ID and a question about related entities need different evidence. I combined BM25 for identifiers and domain terms with ChromaDB cosine similarity for passages that express the same idea in different words.</p>
+      <h2>How the system selects evidence</h2>
+      <p>I stored relationships as triples in Neo4j. Following those links lets the retriever connect facts across documents. A fine-tuned cross-encoder then scores candidate passages so the model receives the most relevant evidence first.</p>
+      <h2>Serving requests and measuring results</h2>
+      <p>I used FastAPI with Redis RQ workers to move queued work off the request path during spikes. On a 400-query evaluation set using Ragas, I measured a 22% reduction in hallucinations. Retrieval latency fell by 35%. The daily traffic figure describes production volume, while the quality result comes from the smaller evaluation set.</p>
+      <a href="/#contact">Discuss this project with me →</a>
+    </article>
+    <nav aria-label="Related projects">
+      <h2>More engineering case studies</h2>
+      <a href="/projects/speaker-identification">Real-time speaker identification with ECAPA-TDNN</a>
+      <a href="/projects/aml-screening">AML screening with OpenSanctions and DistilBERT</a>
+    </nav>
+  </main>
+</body>
+</html>

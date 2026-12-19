@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Real-time speaker identification with ECAPA-TDNN | Abhishek Kumar</title>
+  <meta name="description" content="Abhishek Kumar explains speaker enrollment, voice embeddings and ChromaDB matching in a PyTorch service that achieved 94% accuracy across 250+ users.">
+  <link rel="canonical" href="https://www.abhishekpandey.xyz/projects/speaker-identification">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Real-time speaker identification with ECAPA-TDNN">
+  <meta property="og:description" content="Abhishek Kumar explains speaker enrollment, voice embeddings and ChromaDB matching in a PyTorch service that achieved 94% accuracy across 250+ users.">
+  <meta property="og:url" content="https://www.abhishekpandey.xyz/projects/speaker-identification">
+  <meta property="og:image" content="https://www.abhishekpandey.xyz/images/og-cover.jpg?v=6">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/images/favicon.ico">
+  <link rel="stylesheet" href="/projects/case.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Real-time speaker identification with ECAPA-TDNN",
+  "description": "Abhishek Kumar explains speaker enrollment, voice embeddings and ChromaDB matching in a PyTorch service that achieved 94% accuracy across 250+ users.",
+  "mainEntityOfPage": "https://www.abhishekpandey.xyz/projects/speaker-identification",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.abhishekpandey.xyz/#person",
+    "name": "Abhishek Kumar",
+    "url": "https://www.abhishekpandey.xyz/"
+  }
+}
+  </script>
+</head>
+<body>
+  <header><a href="/">Abhishek Kumar</a><a href="/#projects">All projects</a></header>
+  <main>
+    <article>
+      <small>Engineering case study · Softel Solutions</small>
+      <h1>Real-time speaker identification with ECAPA-TDNN</h1>
+      <p>By <a href="/#about">Abhishek Kumar</a> · AI &amp; Machine Learning Engineer</p>
+      <dl>
+        <div><dt>identification accuracy</dt><dd>94%</dd></div>
+        <div><dt>users</dt><dd>250+</dd></div>
+        <div><dt>profile per speaker</dt><dd>1</dd></div>
+      </dl>
+      <h2>How a voice becomes a searchable profile</h2>
+      <p>The service answers a specific question. Which enrolled speaker most closely matches this clip? I used ECAPA-TDNN in PyTorch to convert short audio windows into compact vectors that represent the speaker’s voice.</p>
+      <h2>Adding speakers without retraining</h2>
+      <p>I kept enrollment state separate for each speaker. New recordings can update an individual profile without retraining the model for everyone. That separation makes enrollment and identification two distinct operations.</p>
+      <h2>What the application receives</h2>
+      <p>For a new recording, the service queries ChromaDB for the closest stored embedding and returns the match with a confidence score. I deployed the pipeline with FastAPI and Docker. The 94% result describes identification across the enrolled population. It does not measure how often the system rejects an unknown speaker.</p>
+      <a href="/#contact">Discuss this project with me →</a>
+    </article>
+    <nav aria-label="Related projects">
+      <h2>More engineering case studies</h2>
+      <a href="/projects/enterprise-graphrag">Enterprise GraphRAG with Neo4j and ChromaDB</a>
+      <a href="/projects/aml-screening">AML screening with OpenSanctions and DistilBERT</a>
+    </nav>
+  </main>
+</body>
+</html>
